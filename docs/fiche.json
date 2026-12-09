@@ -1,7 +1,7 @@
 {
   "latest": {
     "label": "Matchs à venir aujourd’hui (sans direct)",
-    "ts": "08/12/2026 17:07",
+    "ts": "09/12/2026 19:35",
     "picks": [],
     "analyses": 0,
     "demandes": 10
@@ -35,7 +35,7 @@
     }
   ],
   "recent": [],
-  "generated": "08/12/2026 17:07",
+  "generated": "09/12/2026 19:35",
   "config": {
     "hist_n": 10,
     "min_rate": 0.8,
